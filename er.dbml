@@ -1,0 +1,53 @@
+Table user {
+    uid int [pk, increment]
+    first varchar(100) [not null]
+    last varchar(100) [not null]
+    email varchar(255) [not null, unique]
+    hash varchar(255) [not null]
+}
+
+Table order {
+    oid int [pk, increment]
+    uid int [not null]
+}
+
+Table item {
+    oid int [not null]
+    fid int [not null]
+    vid int [not null]
+    count int [not null]
+
+    indexes {
+        (oid, fid, vid) [pk]
+    }
+}
+
+Table family {
+    fid int [pk, increment]
+    manufacturer varchar(100) [not null]
+    name varchar(100) [not null]
+}
+
+Table variant {
+    fid int [not null]
+    vid int [not null]
+    name varchar(100) [not null]
+    price decimal(10, 2) [not null]
+    weight decimal(10, 2) [not null]
+    range int [not null]
+    pax_capacity int [not null]
+    cargo_capacity decimal(10, 2) [not null]
+    cruise_speed int [not null]
+    service_ceiling int [not null]
+    rff_category int [not null]
+
+    indexes {
+        (fid, vid) [pk]
+    }
+}
+
+Ref: order.uid > user.uid
+Ref: item.oid > order.oid
+
+Ref: item.(fid, vid) > variant.(fid, vid)
+Ref: variant.fid > family.fid
