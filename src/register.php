@@ -44,6 +44,7 @@ if (isset($_POST['register'])) {
     } catch (PDOException $e) {
         echo "Registration failed: " . $e->getMessage();
         // TODO lepsie debug msg
+        // TODO nepovol existujuci email
     }
 }
 

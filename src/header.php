@@ -9,9 +9,8 @@
 <body>
 
 <header>
-    <h3>AeroShop</h3>
     <nav>
-        <a href="index.php">Home</a>
+        <a href="index.php"><h3>AeroShop</h3></a>
         <a href="login.php">Login</a>
         <a href="register.php">Register</a>
     </nav>
