@@ -9,7 +9,7 @@
 <body>
 
 <header>
-    <h1>AeroShop</h1>
+    <h2>AeroShop</h2>
     <nav>
         <a href="index.php">Home</a>
         <a href="login.php">Login</a>

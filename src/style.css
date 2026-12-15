@@ -70,16 +70,6 @@ a:active {
     height: 90vh;
 }
 
-.calc {
-    width: 70vw; 
-    max-width: 580px;
-    min-width: 580px;
-}
-
-/* .navbar {
-    margin: 10px;
-} */
-
 .navbar {
     position: fixed;
     top: 0;
