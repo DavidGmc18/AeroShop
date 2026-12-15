@@ -4,19 +4,19 @@
     <h1>Register</h1>
     <form action="register.php" method="post">
         <p>First Name:</p>
-        <input name="first" type="text">
+        <input name="first" type="text" class="myform">
 
         <p>Last Name:</p>
-        <input name="last" type="text">
+        <input name="last" type="text" class="myform">
 
         <p>Email:</p>
-        <input name="email" type="text">
+        <input name="email" type="text" class="myform">
 
         <p>Password:</p>
-        <input name="password" type="password">
+        <input name="password" type="password" class="myform">
         
         <p>
-            <input name="register" type="submit" value="Register">
+            <input name="register" type="submit" value="Register" class="myform">
         </p>
     </form>
 </div>
