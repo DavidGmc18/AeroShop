@@ -2,8 +2,8 @@ Table user {
     uid int [pk, increment]
     first varchar(100) [not null]
     last varchar(100) [not null]
-    email varchar(255) [not null, unique]
-    hash varchar(255) [not null]
+    email varchar(256) [not null, unique]
+    hash varchar(256) [not null]
 }
 
 Table order {

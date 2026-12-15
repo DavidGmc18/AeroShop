@@ -3,7 +3,7 @@
 <!Doctype html>
 <html lang="en">
 <head>
-    <title>Aeroshop</title>
+    <title>AeroShop</title>
     <link rel="stylesheet" type="text/css" href="style.css">
 </head>
 <body>
