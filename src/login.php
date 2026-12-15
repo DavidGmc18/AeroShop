@@ -1,6 +1,6 @@
 <?php require("header.php"); ?>
 
-<div id="logindiv">
+<div id="logindiv" class="box">
     <h1>Login</h1>
     <form action="login.php" method="post">
         <p>Email:</p>
@@ -14,6 +14,9 @@
         </p>
     </form>
 </div>
+
+<canvas id="canvas"></canvas>
+<script type="module" src="main.js"></script>
 
 <?php require("db.php"); 
 

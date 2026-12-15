@@ -6,6 +6,9 @@
     <p>This is my homepage</p>
 </div>
 
+<canvas id="canvas"></canvas>
+<script type="module" src="main.js"></script>
+
 <?php
 
 $sql = "SELECT * FROM user";
