@@ -160,7 +160,7 @@ a:active {
     height: 2000px;
 }
 
-.myform {
+input {
     background-color: #333333;
     color: white;
     padding: 8px;
@@ -171,28 +171,12 @@ a:active {
     margin-bottom: 8px;
 }
 
-.myform:hover {
+input:hover {
     background-color: #555555;
     color: white;
 }
 
-.myform {
-    background-color: #333333;
-    color: white;
-    padding: 8px;
-    text-align: left;
-    border: 1px solid #555555;
-    border-radius: 15px;
-    box-sizing: border-box;
-    margin-bottom: 8px;
-}
-
-.myform:hover {
-    background-color: #555555;
-    color: white;
-}
-
-.myform:focus {
+input:focus {
     background-color: #8800ff;
     border: 1px solid #8800ff;
 }
