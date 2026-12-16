@@ -1,13 +1,14 @@
 <?php require("header.php"); ?>
-<?php require("db.php"); ?>
 
 <div>
-    <h1>Homepage</h1>
+    <br></br>
+    <h1>Aeroshop</h1>
     <p>This is my homepage</p>
 </div>
 
 <canvas id="canvas"></canvas>
 <script type="module" src="main.js"></script>
+<?php require("db.php"); ?>
 
 <?php
 
