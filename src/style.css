@@ -63,6 +63,10 @@ a:active {
     margin-top: 100px;
 }
 
+#homediv {
+    width: 500px;
+}
+
 #canvas {
     position: fixed;
     top: 0;

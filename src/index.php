@@ -3,7 +3,10 @@
 <div>
     <br></br>
     <h1>AeroShop</h1>
-    <p>This is my homepage</p>
+    <div class="box" id=homediv>
+        <p>This is my homepage</p>
+    </div>
+    
 </div>
 
 <canvas id="canvas"></canvas>
