@@ -2,7 +2,7 @@
 
 <div>
     <br></br>
-    <h1>Aeroshop</h1>
+    <h1>AeroShop</h1>
     <p>This is my homepage</p>
 </div>
 
