@@ -10,13 +10,15 @@
         <input name="password" type="password">
         
         <p>
-            <input name="login" type="submit" value="Login">
+            <input name="login" type="submit" value="Login" class="btn">
         </p>
     </form>
 </div>
 
 <canvas id="canvas"></canvas>
 <script type="module" src="main.js"></script>
+
+<?php require("footer.php"); ?>
 
 <?php require("db.php"); 
 
@@ -43,5 +45,3 @@ if (isset($_POST['login'])) {
 }
 
 ?>
-
-<?php require("footer.php"); ?>

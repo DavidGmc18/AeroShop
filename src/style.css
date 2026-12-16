@@ -1,3 +1,7 @@
+html {
+    scroll-behavior: smooth;
+}
+
 h1 {
     text-align: center;
 	color: #ffffff;
@@ -27,6 +31,7 @@ br {
 p {
     color: white;
     text-align: left;
+    margin-bottom: 5px;
 }
 
 body {
@@ -54,7 +59,7 @@ a:active {
 }
 
 #logindiv {
-    width: 600px;
+    width: 500px;
     margin-top: 100px;
 }
 
@@ -75,6 +80,27 @@ a:active {
     height: 90vh;
 }
 
+input[type="submit"] {
+    background: linear-gradient(110deg, #7929d9f0, #a34ce8f0);
+    color: white;
+    border: 1px solid #ffffff26;
+    border-radius: 10px;
+    padding: 0px;
+    font-family: inherit;
+    font-size: 20px;
+    cursor: pointer;
+    transition: all 0.2 ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+input[type="submit"]:hover {
+    background: white;
+    color: black;
+    transition: all 0.2 ease;
+}
+
 nav {
     position: fixed;
     top: 0;
@@ -92,25 +118,29 @@ nav {
     box-sizing: border-box;
 }
 
-.footer {
+footer {
     top: 0;
     left: 0;
     width: 100%;
-    margin: 0;
+    height: 100%;
+    margin-top: 150px;
     padding: 10px;
     background-color: #ffffff00;
+    backdrop-filter: blur(10px);
     border-top: 1px solid #ffffff2e;
     z-index: 10;
     display: flex;
     justify-content: center;
     align-items: center;
     box-sizing: border-box;
+    color: white;
+    padding: 25px;
 }
 
 .box {
     background-color: #ffffff10;
     color: white;
-    padding: 15px;
+    padding: 25px;
     text-align: left;
     border: 1px solid #ffffff2e;
     backdrop-filter: blur(50px);
@@ -148,23 +178,29 @@ nav {
     height: 2000px;
 }
 
+
 input {
-    background-color: #ffffff11;
+    width: 100%;
+    height: 44px;
+    background: #ffffff06;
     color: white;
-    padding: 8px;
-    text-align: left;
-    border: 1px solid #ffffff2d;
-    border-radius: 15px;
+    padding: 10px;
+    border: 1px solid #ffffff29;
+    border-radius: 10px;
+    font-family: inherit;
+    font-size: 15px;
     box-sizing: border-box;
-    margin-bottom: 8px;
+    margin-bottom: 16px;
+    margin-top: 0px;
+    transition: all 0.15s ease;
 }
 
 input:hover {
-    background-color: #ffffff20;
-    color: white;
+    background: #ffffff17;
 }
 
 input:focus {
-    background-color: #8800ff15;
-    border: 1px solid #8800ff15;
+    outline: none;
+    border-color: #8800ff;
+    background: #8800ff14;
 }

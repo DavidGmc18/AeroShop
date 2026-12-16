@@ -16,7 +16,7 @@
         <input name="password" type="password">
         
         <p>
-            <input name="register" type="submit" value="Register">
+            <input name="register" type="submit" value="Register" class="btn">
         </p>
     </form>
 </div>
