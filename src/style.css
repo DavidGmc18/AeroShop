@@ -74,7 +74,7 @@ a:active {
     width: 100vw;
     height: 100vh;
     z-index: -1;
-    filter: brightness(1) blur(60px);
+    filter: brightness(0.4) blur(30px);
 }
 
 .centre-vertically {
@@ -85,7 +85,7 @@ a:active {
 }
 
 input[type="submit"] {
-    background: linear-gradient(110deg, #7929d9f0, #a34ce8f0);
+    background: #ffffff29;
     color: white;
     border: 1px solid #ffffff26;
     border-radius: 10px;
@@ -203,8 +203,13 @@ input:hover {
     background: #ffffff17;
 }
 
-input:focus {
+/* input:focus {
     outline: none;
     border-color: #8800ff;
     background: #8800ff14;
-}
+} */
+
+input:focus {
+    outline: none;
+    border-color: #0088ff;
+    background: #0088ff14;

@@ -118,7 +118,12 @@ export async function mainloop(dt, seaLevel)
     {
         counter += 1;
 
-        trend = Array.from({ length: seaLevel.nRows }, () => Array(seaLevel.nCols).fill(Math.sin(counter * 0.7)));
+        // trend = Array.from({ length: seaLevel.nRows }, () => Array(seaLevel.nCols).fill(Math.sin(counter * 0.7)));
+        trend = Array.from({ length: seaLevel.nRows }, (_, y) =>
+            Array.from({ length: seaLevel.nCols }, (_, x) =>
+                0.3 * Math.sin(counter * 0.1 + x * 0.8 + y * 0.4)
+            )
+        );
         overlay = sumGrids(randomGrid(seaLevel.nCols, seaLevel.nRows, -0.5, 0.5), trend, seaLevel.nCols, seaLevel.nRows);
         newGrid = sumGrids(seaLevel.grid, overlay, seaLevel.nCols, seaLevel.nRows);
 
@@ -226,12 +231,22 @@ export class SeaLevel
             return `rgb(${r}, ${g}, ${b_})`;
         };
 
+        // const stops = [
+        //     0.00, 0x111111,
+        //     0.72, 0x241140,
+        //     0.86, 0x4b1681,
+        //     0.90, 0x8800ff,
+        //     1.0, 0xffffff
+        // ];
+
         const stops = [
-            0.00, 0x111111,
-            0.72, 0x241140,
-            0.86, 0x4b1681,
-            0.90, 0x8800ff,
-            1.0, 0xffffff
+            0.00, 0x17345c,
+            0.70, 0x28649a,
+            0.85, 0x559bd0,
+            0.97, 0x91c5e5,
+            0.98, 0xc9e4f2,
+            0.995, 0xf0f5f8,
+            1.00, 0xffffff
         ];
 
         function getColor(t) 
@@ -272,7 +287,7 @@ window.addEventListener("DOMContentLoaded", () =>
 
     const ctx = canvas.getContext("2d");
 
-    const nCols = 4;
+    const nCols = 8;
     const upScale2D = 25;
     const upScaleTime = 2;
 
@@ -284,5 +299,5 @@ window.addEventListener("DOMContentLoaded", () =>
         upScaleTime
     );
 
-    mainloop(50, seaLevel);
+    mainloop(10, seaLevel);
 });
